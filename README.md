@@ -72,11 +72,3 @@ AppGiaoVat — Kotlin Android app with user authentication and networked backend
 ## Suggested repository tags
 
 android, kotlin, retrofit, okhttp, coroutines, viewbinding, gradle
-
----
-
-If you want, I can also:
-
-- produce a 1–2 line repository description for the GitHub “About” section,
-- add a screenshot to the README and wire a sample API base URL config file,
-- or refactor API models to use idiomatic Kotlin naming and add unit tests.
